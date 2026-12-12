@@ -1,0 +1,10 @@
+{
+  "name": "amer-karim-solar-panel-output",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Solar panel output by Amer Karim: the power a panel gives from the sunshine on it, the energy in a day and a month, how much panel a target needs, and two panels side by side",
+  "type": "commonjs",
+  "scripts": { "test": "node --test" },
+  "license": "MIT",
+  "author": "Amer Karim"
+}
